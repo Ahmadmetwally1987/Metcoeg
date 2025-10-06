@@ -22,7 +22,7 @@ const props = defineProps({
   <div class="grid gap-8 mt-10 mb-20 md:grid-cols-2">
     <div
       v-for="item of items"
-      class="p-8 border-2 border-dashed rounded-sm border-zinc-300 sm:p-12"
+      class="p-8 border-2 border-dashed rounded-sm border-orange-300 bg-gradient-to-br from-orange-50 to-yellow-50 sm:p-12 hover:border-orange-400 transition-colors"
     >
       <h3 class="text-2xl font-semibold text-zinc-800" v-if="item.title">
         {{ item.title }}
